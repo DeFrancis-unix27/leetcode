@@ -1,0 +1,29 @@
+[
+    {
+        "label": "Solution",
+        "kind": 6,
+        "importPath": "first",
+        "description": "first",
+        "peekOfCode": "class Solution:\n    def twosum(nums:list[int], target:int) ->list[int]:\n        for a in range(len(nums)):\n            for b in range(a+1, target):\n                if nums[b] == target - nums(a):\n                    return [b,a]\n        return []\nclass Solution:\n    def twoSum(self, nums: List[int], target: int) -> List[int]:\n        hashmap = {}",
+        "detail": "first",
+        "documentation": {}
+    },
+    {
+        "label": "Solution",
+        "kind": 6,
+        "importPath": "first",
+        "description": "first",
+        "peekOfCode": "class Solution:\n    def twoSum(self, nums: List[int], target: int) -> List[int]:\n        hashmap = {}\n        for i in range(len(nums)):\n            hashmap[nums[i]] = i\n        for i in range(len(nums)):\n            complement = target - nums[i]\n            if complement in hashmap and hashmap[complement] != i:\n                return [i, hashmap[complement]]\n        # If no valid pair is found, return an empty list",
+        "detail": "first",
+        "documentation": {}
+    },
+    {
+        "label": "Solution",
+        "kind": 6,
+        "importPath": "first",
+        "description": "first",
+        "peekOfCode": "class Solution:\n    def twoSum(self, nums: List[int], target: int) -> List[int]:\n        hashmap = {}\n        for i in range(len(nums)):\n            complement = target - nums[i]\n            if complement in hashmap:\n                return [i, hashmap[complement]]\n            hashmap[nums[i]] = i\n        # Return an empty list if no solution is found\n        return []",
+        "detail": "first",
+        "documentation": {}
+    }
+]
